@@ -1,0 +1,1 @@
+A console-based Java to-do list application. It allows users to add and view tasks, which are saved to a file using Java's file I/O streams for persistent storage. The project demonstrates core Java concepts like user input handling, file management, and basic error handling.
